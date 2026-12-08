@@ -88,7 +88,6 @@ def write_lines(pdf, n):
     pdf.ln(4)
 
 def footer(pdf):
-    def footer(pdf):
     pdf.set_auto_page_break(auto=False)
     pdf.set_y(-16)
     pdf.set_text_color(150, 145, 135)
