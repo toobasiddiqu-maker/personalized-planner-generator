@@ -3,8 +3,30 @@ from groq import Groq
 from fpdf import FPDF
 
 st.set_page_config(page_title="Personalized Planner Generator")
+
+st.markdown("""
+<style>
+.stApp { background-color: #F6F1E8; }
+h1 { color: #5C4C36; text-align: center; }
+.stButton > button, .stDownloadButton > button {
+    background-color: #A88454; color: white; border: none;
+    border-radius: 10px; padding: 0.5rem 1.5rem; font-weight: bold;
+}
+.stButton > button:hover, .stDownloadButton > button:hover {
+    background-color: #8F6F42; color: white;
+}
+.banner {
+    background-color: #A88454; color: white; text-align: center;
+    padding: 14px; border-radius: 12px; font-size: 20px;
+    font-weight: bold; letter-spacing: 3px; margin-bottom: 12px;
+}
+.sub { text-align: center; color: #5C4C36; margin-bottom: 8px; }
+</style>
+<div class="banner">ECHOES OF GRATITUDE</div>
+""", unsafe_allow_html=True)
+
 st.title("Personalized Planner Generator")
-st.write("Answer a few questions and get a beautiful 7-day planner made just for you, as a designed PDF.")
+st.markdown('<div class="sub">Answer a few questions and get a beautiful 7-day planner made just for you, as a designed PDF.</div>', unsafe_allow_html=True)
 
 THEMES = {
     "Echoes Beige": {"bg": (246, 241, 232), "main": (168, 132, 84), "dark": (92, 76, 54)},
