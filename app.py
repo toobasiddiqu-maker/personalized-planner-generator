@@ -88,10 +88,13 @@ def write_lines(pdf, n):
     pdf.ln(4)
 
 def footer(pdf):
+    def footer(pdf):
+    pdf.set_auto_page_break(auto=False)
     pdf.set_y(-16)
     pdf.set_text_color(150, 145, 135)
     pdf.set_font("helvetica", "", 8)
     pdf.cell(0, 8, "Echoes Of Gratitude", align="C")
+    pdf.set_auto_page_break(auto=True, margin=14)
 
 def make_pdf(person, focus, theme_name, days):
     th = THEMES[theme_name]
